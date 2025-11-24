@@ -1,0 +1,14 @@
+C:\Users\USER\OneDrive\Desktop\C#\ClothingClassWork\bin\Debug\net8.0\ClothingClassWork.exe
+C:\Users\USER\OneDrive\Desktop\C#\ClothingClassWork\bin\Debug\net8.0\ClothingClassWork.deps.json
+C:\Users\USER\OneDrive\Desktop\C#\ClothingClassWork\bin\Debug\net8.0\ClothingClassWork.runtimeconfig.json
+C:\Users\USER\OneDrive\Desktop\C#\ClothingClassWork\bin\Debug\net8.0\ClothingClassWork.dll
+C:\Users\USER\OneDrive\Desktop\C#\ClothingClassWork\bin\Debug\net8.0\ClothingClassWork.pdb
+C:\Users\USER\OneDrive\Desktop\C#\ClothingClassWork\obj\Debug\net8.0\ClothingClassWork.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\OneDrive\Desktop\C#\ClothingClassWork\obj\Debug\net8.0\ClothingClassWork.AssemblyInfoInputs.cache
+C:\Users\USER\OneDrive\Desktop\C#\ClothingClassWork\obj\Debug\net8.0\ClothingClassWork.AssemblyInfo.cs
+C:\Users\USER\OneDrive\Desktop\C#\ClothingClassWork\obj\Debug\net8.0\ClothingClassWork.csproj.CoreCompileInputs.cache
+C:\Users\USER\OneDrive\Desktop\C#\ClothingClassWork\obj\Debug\net8.0\ClothingClassWork.dll
+C:\Users\USER\OneDrive\Desktop\C#\ClothingClassWork\obj\Debug\net8.0\refint\ClothingClassWork.dll
+C:\Users\USER\OneDrive\Desktop\C#\ClothingClassWork\obj\Debug\net8.0\ClothingClassWork.pdb
+C:\Users\USER\OneDrive\Desktop\C#\ClothingClassWork\obj\Debug\net8.0\ClothingClassWork.genruntimeconfig.cache
+C:\Users\USER\OneDrive\Desktop\C#\ClothingClassWork\obj\Debug\net8.0\ref\ClothingClassWork.dll
